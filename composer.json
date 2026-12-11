@@ -3,11 +3,31 @@
   "description": "Framework-independent AI generation, image understanding, embeddings, agents and retrieval-augmented knowledge for Prefab PHP.",
   "type": "library",
   "license": "MIT",
-  "keywords": ["php", "prefab", "ai", "llm", "vision", "embeddings", "rag", "openai", "ollama", "modular"],
-  "homepage": "https://github.com/tihloh/prefab-php",
-  "authors": [{"name": "Christian Bustamante"}],
-  "support": {"issues": "https://github.com/tihloh/prefab-php/issues","source": "https://github.com/tihloh/prefab-php"},
-  "require": {"php": ">=8.1"},
+  "keywords": [
+    "php",
+    "prefab",
+    "ai",
+    "llm",
+    "vision",
+    "embeddings",
+    "rag",
+    "openai",
+    "ollama",
+    "modular"
+  ],
+  "homepage": "https://github.com/tihloh/prefab-ai",
+  "authors": [
+    {
+      "name": "Christian Bustamante"
+    }
+  ],
+  "support": {
+    "issues": "https://github.com/tihloh/prefab-ai/issues",
+    "source": "https://github.com/tihloh/prefab-ai"
+  },
+  "require": {
+    "php": ">=8.1"
+  },
   "suggest": {
     "ext-curl": "Required by the default HTTP transport.",
     "ext-fileinfo": "Required to validate image uploads.",
@@ -15,6 +35,17 @@
     "tihloh/prefab-core": "Optional connection management when using the PDO-backed knowledge store.",
     "tihloh/prefab-files": "Optional source-document storage integration."
   },
-  "autoload": {"psr-4": {"Tihloh\\Prefab\\AI\\": "src/"}},
-  "scripts": {"test": ["@php tests/tools.php", "@php tests/images.php", "@php tests/embeddings.php", "@php tests/knowledge.php"]}
+  "autoload": {
+    "psr-4": {
+      "Tihloh\\Prefab\\AI\\": "src/"
+    }
+  },
+  "scripts": {
+    "test": [
+      "@php tests/tools.php",
+      "@php tests/images.php",
+      "@php tests/embeddings.php",
+      "@php tests/knowledge.php"
+    ]
+  }
 }

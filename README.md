@@ -8,7 +8,16 @@ Standalone source repository for the Prefab AI package. It is installable direct
 
 ## Install during development
 
-Add this repository as a Composer VCS repository, then require the development branch: PHP 8.1+ is required, with ext-curl for the default transport and ext-fileinfo for image validation.
+Add this repository as a Composer VCS repository, then require the development branch:
+
+```bash
+composer config repositories.prefab-ai vcs https://github.com/tihloh/prefab-ai
+composer require tihloh/prefab-ai:dev-main
+```
+
+The package is not yet tagged as a stable release or published to Packagist.
+
+PHP 8.1+ is required, with ext-curl for the default transport and ext-fileinfo for image validation.
 
 ## Text usage
 
